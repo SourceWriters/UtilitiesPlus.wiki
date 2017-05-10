@@ -11,11 +11,11 @@ For all Commands: _utilitiesplus.*_
 
 ## Warp-Commands
 
-**/setwarp <Warp>** - Sets a defined WarpPoint to the Players Location (_Permission_: utilitiesplus.setwarp)
+**/setwarp (Warp)** - Sets a defined WarpPoint to the Players Location (_Permission_: utilitiesplus.setwarp)
 
-**/remwarp <Warp>** - Removes a defined WarpPoint (_Permission_: utilitiesplus.removewarp)
+**/remwarp (Warp)** - Removes a defined WarpPoint (_Permission_: utilitiesplus.removewarp)
 
-**/warp <Warp>** - Teleports to the defined Warp (_Permission_: utilitiesplus.warp.*(For all Warps) or utilitiesplus.warp.WarpName)
+**/warp (Warp)** - Teleports to the defined Warp (_Permission_: utilitiesplus.warp.*(For all Warps) or utilitiesplus.warp.WarpName)
 
 **/warps** - Lists all Warps (_Permission_: utilitiesplus.warps)
 
@@ -36,7 +36,7 @@ Permission for all Time-Commands: _utilitiesplus.times.*_
 
 ## Invsee-Command
 
-**/invsee <Player>** - Shows you other Players Inventory, items can be removed via the GUI (_Permission_: utilitiesplus.invsee)
+**/invsee (Player)** - Shows you other Players Inventory, items can be removed via the GUI (_Permission_: utilitiesplus.invsee)
 
 ## GameMode-Command
 
@@ -50,7 +50,7 @@ utilitiesplus.gamemode.other.* - All GameModes for others
 
 utilitiesplus.gamemode.<self/other>.<0|1|2|3> - Defined GameMode for yourself/others
 
-**/gm <0|1|2|3> [Player]** - Change your/other Players GameMode
+**/gm (0|1|2|3) [Player]** - Change your/other Players GameMode
 
 ## Home-Command
 
@@ -76,9 +76,9 @@ Permission for all Money-Commands: _utilitiesplus.money.*_
 
 **/money** - Inform about /money help (_Permission_: utilitiesplus.money.help)
 **/money help** - Show all Commands (_Permission_: utilitiesplus.money.help)
-**/money add <Amount> <Player>** - Adds money to a players balance (_Permission_: utilitiesplus.money.add)
-**/money remove <Amount> <Player>** - Removes money from a players balance (_Permission_: utilitiesplus.money.remove)
-**/money set <Amount> <Player>** - Set players balance (_Permission_: utilitiesplus.money.set)
+**/money add (Amount) (Player)** - Adds money to a players balance (_Permission_: utilitiesplus.money.add)
+**/money remove (Amount) (Player)** - Removes money from a players balance (_Permission_: utilitiesplus.money.remove)
+**/money set (Amount) (Player)** - Set players balance (_Permission_: utilitiesplus.money.set)
 
 ## Balance-Command
 
