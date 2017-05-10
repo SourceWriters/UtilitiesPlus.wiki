@@ -84,3 +84,11 @@ Permission for all Money-Commands: _utilitiesplus.money.*_
 ## Fly-Command
 
 **/fly** - Enable/Disable fly (_Permission_: utilitiesplus.fly)
+
+## GodMode-Command
+
+**/god** - Enable/Disable God-Mode (_Permission_: utilitiesplus.god)
+
+## Tpall-Command
+
+**/tpall** - Tp all Players without the Permission utilitiesplus.tpall.bypass to you (_Permission_: utilitiesplus.tpall)
