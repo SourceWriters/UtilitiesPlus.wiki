@@ -1,4 +1,7 @@
 # Commands & Permissions
+
+For all Commands: _utilitiesplus.*_
+
 ## Spawn-Commands
 
 **/setspawn** - Sets the SpawnPoint (_Permission_: utilitiesplus.setspawn)
