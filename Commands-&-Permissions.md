@@ -75,9 +75,13 @@ utilitiesplus.gamemode.<self/other>.<0|1|2|3> - Defined GameMode for yourself/ot
 Permission for all Money-Commands: _utilitiesplus.money.*_
 
 **/money** - Inform about /money help (_Permission_: utilitiesplus.money.help)
+
 **/money help** - Show all Commands (_Permission_: utilitiesplus.money.help)
+
 **/money add (Amount) (Player)** - Adds money to a players balance (_Permission_: utilitiesplus.money.add)
+
 **/money remove (Amount) (Player)** - Removes money from a players balance (_Permission_: utilitiesplus.money.remove)
+
 **/money set (Amount) (Player)** - Set players balance (_Permission_: utilitiesplus.money.set)
 
 ## Balance-Command
