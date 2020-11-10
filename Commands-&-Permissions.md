@@ -52,6 +52,14 @@ utilitiesplus.gamemode.<self/other>.<0|1|2|3> - Defined GameMode for yourself/ot
 
 **/gm (0|1|2|3) [Player]** - Change your/other Players GameMode
 
+**/gma [Player]** - Change your/other Players GameMode to Adventure
+
+**/gms [Player]** - Change your/other Players GameMode to Survival
+
+**/gmc [Player]** - Change your/other Players GameMode to Creative
+
+**/gmsp [Player]** - Change your/other Players GameMode to Spectator
+
 ## Home-Command
 
 **/sethome** - Set your own home (_Permission_: utilitiesplus.home.sethome or utilitiesplus.home.*)
@@ -99,3 +107,11 @@ Permission for all Money-Commands: _utilitiesplus.money.*_
 ## Tpall-Command
 
 **/tpall** - Tp all Players without the Permission utilitiesplus.tpall.bypass to you (_Permission_: utilitiesplus.tpall)
+
+## EnderChest-Command
+
+**/ec** - Opens Enderchest-Inventory (_Permission_: utilitiesplus.enderchest)
+
+**/echest** - Opens Enderchest-Inventory (_Permission_: utilitiesplus.enderchest)
+
+**/enderchest** - Opens Enderchest-Inventory (_Permission_: utilitiesplus.enderchest)
